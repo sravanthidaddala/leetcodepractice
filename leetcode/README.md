@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0027-remove-element) |
+| [2342-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2342-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -25,4 +26,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
+## Prefix Sum
+|  |
+| ------- |
+| [2342-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2342-minimum-average-difference) |
 <!---LeetCode Topics End-->
