@@ -9,10 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0027-remove-element) |
 | [2342-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2342-minimum-average-difference) |
+| [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0001-two-sum) |
+| [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -22,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
+| [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -30,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2342-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2342-minimum-average-difference) |
+## String Matching
+|  |
+| ------- |
+| [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
