@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0014-longest-common-prefix) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3983-subsequence-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -27,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2256-minimum-average-difference) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
