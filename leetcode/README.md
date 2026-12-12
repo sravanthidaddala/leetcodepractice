@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Two Pointers
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
+| [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Trie
 |  |
@@ -49,5 +51,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
