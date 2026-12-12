@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0027-remove-element) |
 | [2342-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2342-minimum-average-difference) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -37,4 +38,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
+## Math
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
