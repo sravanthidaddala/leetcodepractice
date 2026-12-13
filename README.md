@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0014-longest-common-prefix) |
+| [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0242-valid-anagram) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3983-subsequence-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
@@ -32,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/3983-subsequence-after-one-replacement) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
