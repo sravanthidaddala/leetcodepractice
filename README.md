@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0014-longest-common-prefix) |
+| [1480-running-sum-of-1d-array](https://github.com/sravanthidaddala/leetcodepractice/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2256-minimum-average-difference) |
 ## String
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/sravanthidaddala/leetcodepractice/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2256-minimum-average-difference) |
 ## Two Pointers
 |  |
