@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
+| [1954-replace-all-digits-with-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/1954-replace-all-digits-with-characters) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Trie
 |  |
