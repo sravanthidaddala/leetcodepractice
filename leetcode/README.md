@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0027-remove-element) |
+| [0049-group-anagrams](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0049-group-anagrams) |
 | [1603-running-sum-of-1d-array](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2193-count-fertile-pyramids-in-a-land) |
 | [2342-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2342-minimum-average-difference) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Two Pointers
@@ -28,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
 | [1954-replace-all-digits-with-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/1954-replace-all-digits-with-characters) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
@@ -55,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
