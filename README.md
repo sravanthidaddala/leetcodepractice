@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/sravanthidaddala/leetcodepractice/tree/master/1480-running-sum-of-1d-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2256-minimum-average-difference) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## String
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
