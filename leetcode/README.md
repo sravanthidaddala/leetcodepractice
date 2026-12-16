@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2193-count-fertile-pyramids-in-a-land) |
 | [2342-minimum-average-difference](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2342-minimum-average-difference) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2193-count-fertile-pyramids-in-a-land) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Matrix
 |  |
 | ------- |
