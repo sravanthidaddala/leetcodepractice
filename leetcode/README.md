@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
+| [0415-add-strings](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0415-add-strings) |
 | [1954-replace-all-digits-with-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/1954-replace-all-digits-with-characters) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Trie
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0415-add-strings) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -76,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Simulation
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0415-add-strings) |
 <!---LeetCode Topics End-->
