@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
 | [2393-match-substring-after-replacement](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/2393-match-substring-after-replacement) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0242-valid-anagram) |
@@ -82,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0415-add-strings) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
