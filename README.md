@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0242-valid-anagram) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
@@ -63,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sravanthidaddala/leetcodepractice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/sravanthidaddala/leetcodepractice/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
